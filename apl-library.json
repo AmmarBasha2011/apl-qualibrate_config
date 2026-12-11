@@ -1,0 +1,20 @@
+{
+  "name": "qualibrate_config",
+  "package": "qualibrate-config",
+  "version": "1.0.0",
+  "title": "مكتبة qualibrate_config للغة APL",
+  "description": "مكتبة qualibrate_config للغة APL. كلمات عربية للغة APL تلف حزمة qualibrate_config.",
+  "entry": "qualibrate_config_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qualibrate-config"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qualibrate_config"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qualibrate_config"
+}
